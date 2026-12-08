@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numeria — число жизненного пути</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header class="header">
+            <h1>Numeria</h1>
+            <p>Открой значение своего числа жизненного пути</p>
+        </header>
+
+        <section class="calculator">
+            <h2>Рассчитай своё число</h2>
+            <p>Введи дату своего рождения</p>
+
+            <input type="date" id="birthDate">
+
+            <button id="calculateButton">Рассчитать</button>
+
+            <p id="errorMessage" class="error"></p>
+        </section>
+
+        <section id="result" class="result" hidden></section>
+
+        <footer>
+            <p>Numeria — исследование нумерологии в рамках учебного проекта</p>
+            <p>Информация носит развлекательный характер и не является научной оценкой личности.</p>
+        </footer>
+    </main>
+
+</body>
+</html>
